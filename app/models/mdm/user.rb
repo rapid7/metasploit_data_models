@@ -108,7 +108,7 @@ class Mdm::User < ApplicationRecord
   # @return [Boolean]
 
   #
-  # Serialziations
+  # Serializations
   #
 
   # Hash of user preferences
@@ -135,7 +135,7 @@ class Mdm::User < ApplicationRecord
   #     serialized fields)
   #
   #   Last IP address from which this user logged in.  Used to report currently active user session's IP when the user
-  #   is logged off because theire `session[:session_id]` does not match {#session_key}.
+  #   is logged off because their `session[:session_id]` does not match {#session_key}.
   #
   #   @return [String, nil]
   serialized_prefs_attr_accessor :last_login_address

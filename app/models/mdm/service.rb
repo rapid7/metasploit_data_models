@@ -52,7 +52,7 @@ class Mdm::Service < ApplicationRecord
              inverse_of: :services
 
   # @!attribute loots
-  #   Loot gathers from this service.
+  #   Loot gathered from this service.
   #
   #   @return [ActiveRecord::Relation<Mdm::Loot>]
   has_many :loots,
@@ -139,7 +139,7 @@ class Mdm::Service < ApplicationRecord
   has_many :web_pages, :through => :web_sites, :class_name => 'Mdm::WebPage'
 
   # @!attribute [r] web_forms
-  #   Form in the {#web_sites} on top of this service.
+  #   Forms in the {#web_sites} on top of this service.
   #
   #   @return [Array<Mdm::WebForm>]
   has_many :web_forms, :through => :web_sites, :class_name => 'Mdm::WebForm'
