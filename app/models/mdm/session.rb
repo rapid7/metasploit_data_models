@@ -38,7 +38,7 @@ class Mdm::Session < ApplicationRecord
              inverse_of: :sessions
 
   # @!attribute [rw] routes
-  #   Routes tunneled throug this session.
+  #   Routes tunneled through this session.
   #
   #   @return [ActiveRecord::Relation<Mdm::Route>]
   has_many :routes,
@@ -125,7 +125,7 @@ class Mdm::Session < ApplicationRecord
   #   @return [DateTime]
 
   # @!attribute [rw] close_reason
-  #   Why the session was closed.  Used to differentiate between user killing it local and the session being killed on
+  #   Why the session was closed.  Used to differentiate between user killing it locally and the session being killed on
   #   the remote end.
   #
   #   @return [String]
